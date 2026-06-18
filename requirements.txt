@@ -1,0 +1,7 @@
+# Python deps for the data pipeline (src/build_weekly_dataset.py, src/build_design_matrix.py)
+pandas>=2.0
+numpy>=1.24
+scikit-learn>=1.4
+yfinance>=0.2.50
+openpyxl>=3.1   # read .xlsx inputs
+xlrd>=2.0       # read the legacy .xls TSX history
